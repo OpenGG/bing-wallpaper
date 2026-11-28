@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Bridges through time
+
+Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)
+
+![Bridges through time](https://bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-11-28
+
+Download 4k: [Bridges through time](https://bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Ribbons of gray and gold
 
 Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)
@@ -116,16 +126,6 @@ The "Body of Knowledge" sculpture by Jaume Plensa at Goethe University in Frankf
 Date: 2026-11-19
 
 Download 4k: [Where ideas take shape](https://bing.com/th?id=OHR.KnowledgeSculpture_EN-US9746703110_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Hunting from dusk till dawn
-
-Pair of barn owls (© Zahoor Salmi/Getty Images)
-
-![Hunting from dusk till dawn](https://bing.com/th?id=OHR.BarnOwlsUnite_EN-US9661992435_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-11-18
-
-Download 4k: [Hunting from dusk till dawn](https://bing.com/th?id=OHR.BarnOwlsUnite_EN-US9661992435_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
