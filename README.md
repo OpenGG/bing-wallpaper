@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Skimming the sea
+
+Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)
+
+![Skimming the sea](https://bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-11-29
+
+Download 4k: [Skimming the sea](https://bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Bridges through time
 
 Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)
@@ -116,16 +126,6 @@ Diving humpback whale, Kvaloya, Troms, Northern Norway (© Espen Bergersen/Minde
 Date: 2026-11-20
 
 Download 4k: [Feasting in the fjords](https://bing.com/th?id=OHR.Megaptera_EN-US1728719939_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Where ideas take shape
-
-The "Body of Knowledge" sculpture by Jaume Plensa at Goethe University in Frankfurt, Germany (© Todamo/Shutterstock)
-
-![Where ideas take shape](https://bing.com/th?id=OHR.KnowledgeSculpture_EN-US9746703110_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-11-19
-
-Download 4k: [Where ideas take shape](https://bing.com/th?id=OHR.KnowledgeSculpture_EN-US9746703110_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
