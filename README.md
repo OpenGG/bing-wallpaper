@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Home of the emperors
+
+Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)
+
+![Home of the emperors](https://bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-01
+
+Download 4k: [Home of the emperors](https://bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Skye's sliding landscape
 
 The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)
@@ -117,17 +127,9 @@ Date: 2026-11-22
 
 Download 4k: [Shelter among the waves](https://bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
-## Terracotta dreams
-
-Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)
-
-![Terracotta dreams](https://bing.com/th?id=OHR.RedNice_EN-US9978351403_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-11-21
-
-Download 4k: [Terracotta dreams](https://bing.com/th?id=OHR.RedNice_EN-US9978351403_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
 # Archives
+
+[2026-12](./archive/2026/12.md)
 
 [2026-11](./archive/2026/11.md)
 
