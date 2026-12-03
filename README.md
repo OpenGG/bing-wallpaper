@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Dawn over Valletta
+
+The historic city of Valletta, Malta (© RudyBalasko/Getty Images)
+
+![Dawn over Valletta](https://bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-02
+
+Download 4k: [Dawn over Valletta](https://bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Home of the emperors
 
 Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)
@@ -116,16 +126,6 @@ Fiddlehead fern (© Reza Saputra/Getty Images)
 Date: 2026-11-23
 
 Download 4k: [Geometry in nature](https://bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Shelter among the waves
-
-The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)
-
-![Shelter among the waves](https://bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-11-22
-
-Download 4k: [Shelter among the waves](https://bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
