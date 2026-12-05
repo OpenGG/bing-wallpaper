@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Life along the water's edge
+
+Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)
+
+![Life along the water's edge](https://bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-05
+
+Download 4k: [Life along the water's edge](https://bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## A lasting spot in the wild
 
 Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
@@ -116,16 +126,6 @@ Two wild tom turkeys (© davidsdodd/Getty Images)
 Date: 2026-11-26
 
 Download 4k: [Turkey twins](https://bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## A southwestern snowfall
-
-Sunset Point, Bryce Canyon National Park, Utah (© Colin D. Young/Alamy)
-
-![A southwestern snowfall](https://bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-11-25
-
-Download 4k: [A southwestern snowfall](https://bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
