@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Storybook panorama
+
+Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
+
+![Storybook panorama](https://bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-06
+
+Download 4k: [Storybook panorama](https://bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Life along the water's edge
 
 Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)
@@ -116,16 +126,6 @@ Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)
 Date: 2026-11-27
 
 Download 4k: [Ribbons of gray and gold](https://bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Turkey twins
-
-Two wild tom turkeys (© davidsdodd/Getty Images)
-
-![Turkey twins](https://bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-11-26
-
-Download 4k: [Turkey twins](https://bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
