@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## A day of infamy
+
+American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
+
+![A day of infamy](https://bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-07
+
+Download 4k: [A day of infamy](https://bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Storybook panorama
 
 Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
@@ -116,16 +126,6 @@ Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)
 Date: 2026-11-28
 
 Download 4k: [Bridges through time](https://bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Ribbons of gray and gold
-
-Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)
-
-![Ribbons of gray and gold](https://bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-11-27
-
-Download 4k: [Ribbons of gray and gold](https://bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
