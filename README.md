@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Celebrating nature's giants
+
+Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)
+
+![Celebrating nature's giants](https://bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-11
+
+Download 4k: [Celebrating nature's giants](https://bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Breath of the wild
 
 Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)
@@ -116,16 +126,6 @@ The historic city of Valletta, Malta (© RudyBalasko/Getty Images)
 Date: 2026-12-02
 
 Download 4k: [Dawn over Valletta](https://bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Home of the emperors
-
-Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)
-
-![Home of the emperors](https://bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-01
-
-Download 4k: [Home of the emperors](https://bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
