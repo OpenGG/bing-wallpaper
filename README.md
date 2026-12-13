@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Small but sturdy
+
+Icelandic horses at sunset (© Jude Limage/Getty Images)
+
+![Small but sturdy](https://bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-13
+
+Download 4k: [Small but sturdy](https://bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Hailing a holiday favorite
 
 Poinsettia plant (© egiadone/Getty Images)
@@ -116,16 +126,6 @@ Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
 Date: 2026-12-04
 
 Download 4k: [A lasting spot in the wild](https://bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Rooted in history
-
-Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)
-
-![Rooted in history](https://bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-03
-
-Download 4k: [Rooted in history](https://bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
