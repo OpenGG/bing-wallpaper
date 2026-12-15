@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Birdwatchers assemble!
+
+Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)
+
+![Birdwatchers assemble!](https://bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-14
+
+Download 4k: [Birdwatchers assemble!](https://bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Small but sturdy
 
 Icelandic horses at sunset (© Jude Limage/Getty Images)
@@ -116,16 +126,6 @@ Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photog
 Date: 2026-12-05
 
 Download 4k: [Life along the water's edge](https://bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## A lasting spot in the wild
-
-Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
-
-![A lasting spot in the wild](https://bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-04
-
-Download 4k: [A lasting spot in the wild](https://bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
