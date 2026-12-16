@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Aglow in the Black Forest
+
+Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)
+
+![Aglow in the Black Forest](https://bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-15
+
+Download 4k: [Aglow in the Black Forest](https://bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Birdwatchers assemble!
 
 Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)
@@ -116,16 +126,6 @@ Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Ge
 Date: 2026-12-06
 
 Download 4k: [Storybook panorama](https://bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Life along the water's edge
-
-Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)
-
-![Life along the water's edge](https://bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-05
-
-Download 4k: [Life along the water's edge](https://bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
