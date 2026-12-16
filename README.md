@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Snow and alpenglow
+
+Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
+
+![Snow and alpenglow](https://bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-16
+
+Download 4k: [Snow and alpenglow](https://bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Aglow in the Black Forest
 
 Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)
@@ -116,16 +126,6 @@ American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Mic
 Date: 2026-12-07
 
 Download 4k: [A day of infamy](https://bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Storybook panorama
-
-Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
-
-![Storybook panorama](https://bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-06
-
-Download 4k: [Storybook panorama](https://bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
