@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## The glow of inspiration
+
+Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)
+
+![The glow of inspiration](https://bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-18
+
+Download 4k: [The glow of inspiration](https://bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Taking the scenic route
 
 First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)
@@ -116,16 +126,6 @@ Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)
 Date: 2026-12-09
 
 Download 4k: [The golden glow of history](https://bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Dance of the Northern Lights
-
-Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)
-
-![Dance of the Northern Lights](https://bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-08
-
-Download 4k: [Dance of the Northern Lights](https://bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
