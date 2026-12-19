@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## A black and white winter
+
+Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)
+
+![A black and white winter](https://bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-19
+
+Download 4k: [A black and white winter](https://bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## The glow of inspiration
 
 Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)
@@ -116,16 +126,6 @@ Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)
 Date: 2026-12-10
 
 Download 4k: [Breath of the wild](https://bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## The golden glow of history
-
-Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)
-
-![The golden glow of history](https://bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-09
-
-Download 4k: [The golden glow of history](https://bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
