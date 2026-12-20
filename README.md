@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Warming up the polar night
+
+Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)
+
+![Warming up the polar night](https://bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-20
+
+Download 4k: [Warming up the polar night](https://bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## A black and white winter
 
 Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)
@@ -116,16 +126,6 @@ Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand puro
 Date: 2026-12-11
 
 Download 4k: [Celebrating nature's giants](https://bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Breath of the wild
-
-Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)
-
-![Breath of the wild](https://bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-10
-
-Download 4k: [Breath of the wild](https://bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
