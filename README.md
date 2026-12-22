@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## A nub of holiday magic
+
+Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)
+
+![A nub of holiday magic](https://bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-22
+
+Download 4k: [A nub of holiday magic](https://bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Golden light on the longest night
 
 The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)
@@ -116,16 +126,6 @@ Icelandic horses at sunset (© Jude Limage/Getty Images)
 Date: 2026-12-13
 
 Download 4k: [Small but sturdy](https://bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Hailing a holiday favorite
-
-Poinsettia plant (© egiadone/Getty Images)
-
-![Hailing a holiday favorite](https://bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-12
-
-Download 4k: [Hailing a holiday favorite](https://bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
