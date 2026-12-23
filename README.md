@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Wrapped in lights
+
+The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)
+
+![Wrapped in lights](https://bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-23
+
+Download 4k: [Wrapped in lights](https://bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## A nub of holiday magic
 
 Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)
@@ -116,16 +126,6 @@ Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Mi
 Date: 2026-12-14
 
 Download 4k: [Birdwatchers assemble!](https://bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Small but sturdy
-
-Icelandic horses at sunset (© Jude Limage/Getty Images)
-
-![Small but sturdy](https://bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-13
-
-Download 4k: [Small but sturdy](https://bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
