@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## 'Twas the night before Christmas
+
+Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)
+
+!['Twas the night before Christmas](https://bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-24
+
+Download 4k: ['Twas the night before Christmas](https://bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Wrapped in lights
 
 The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)
@@ -116,16 +126,6 @@ Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich
 Date: 2026-12-15
 
 Download 4k: [Aglow in the Black Forest](https://bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Birdwatchers assemble!
-
-Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)
-
-![Birdwatchers assemble!](https://bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-14
-
-Download 4k: [Birdwatchers assemble!](https://bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
