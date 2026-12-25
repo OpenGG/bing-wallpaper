@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## Happy holidays!
+
+Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)
+
+![Happy holidays!](https://bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-25
+
+Download 4k: [Happy holidays!](https://bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## 'Twas the night before Christmas
 
 Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)
@@ -116,16 +126,6 @@ Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Al
 Date: 2026-12-16
 
 Download 4k: [Snow and alpenglow](https://bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Aglow in the Black Forest
-
-Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)
-
-![Aglow in the Black Forest](https://bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-15
-
-Download 4k: [Aglow in the Black Forest](https://bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
