@@ -27,6 +27,16 @@ DOH_URL=https://dns.alidns.com/dns-query \
 
 # Latest wallpapers
 
+## A breath of fresh air
+
+Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)
+
+![A breath of fresh air](https://bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
+
+Date: 2026-12-26
+
+Download 4k: [A breath of fresh air](https://bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
 ## Happy holidays!
 
 Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)
@@ -116,16 +126,6 @@ First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images P
 Date: 2026-12-17
 
 Download 4k: [Taking the scenic route](https://bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-## Snow and alpenglow
-
-Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
-
-![Snow and alpenglow](https://bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1024&h=576&rs=1&c=4)
-
-Date: 2026-12-16
-
-Download 4k: [Snow and alpenglow](https://bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
 # Archives
 
